@@ -1,0 +1,7 @@
+{
+  "displayName": "EPM - Allow Approved Printer Driver & Network Diagnostics",
+  "elevationType": "userConfirmed",
+  "validation": "certificateAndHash",
+  "justificationRequired": true,
+  "auditMode": false
+}
